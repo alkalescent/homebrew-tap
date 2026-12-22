@@ -8,8 +8,8 @@
 class Interstellar < Formula
   desc "A command-line tool for managing cryptocurrency mnemonics using BIP39 and SLIP39 standards"
   homepage "https://github.com/alkalescent/interstellar"
-  url "https://github.com/alkalescent/interstellar/archive/refs/tags/v1.5.5.tar.gz"
-  sha256 "ef0e54f8f8898cf07d0c3c79d316e26b630fb20cc39b2c62481b11fff4cccf04"
+  url "https://github.com/alkalescent/interstellar/archive/refs/tags/v1.5.6.tar.gz"
+  sha256 "2a09ef855a4b6f16611a45401e098e6610c92a22a569784a2bc8047bef51a89a"
   head "https://github.com/alkalescent/interstellar.git", branch: "master"
   license "MIT"
 
