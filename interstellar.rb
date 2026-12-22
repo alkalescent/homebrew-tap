@@ -6,12 +6,10 @@
 # Supports both release (url/sha256) and HEAD (head) modes
 
 class Interstellar < Formula
-  include Language::Python::Virtualenv
-
   desc "A command-line tool for managing cryptocurrency mnemonics using BIP39 and SLIP39 standards"
   homepage "https://github.com/alkalescent/interstellar"
-  url "https://github.com/alkalescent/interstellar/archive/refs/tags/v1.5.4.tar.gz"
-  sha256 "7666b0c936d22ce8426ad2ca511cd0cdb6e2f89106e1f299a3fd30eac8f6e467"
+  url "https://github.com/alkalescent/interstellar/archive/refs/tags/v1.5.5.tar.gz"
+  sha256 "ef0e54f8f8898cf07d0c3c79d316e26b630fb20cc39b2c62481b11fff4cccf04"
   head "https://github.com/alkalescent/interstellar.git", branch: "master"
   license "MIT"
 
