@@ -6,12 +6,10 @@
 # Supports both release (url/sha256) and HEAD (head) modes
 
 class Silicon < Formula
-  include Language::Python::Virtualenv
-
   desc "A Python CLI hello world template"
   homepage "https://github.com/alkalescent/silicon"
-  url "https://github.com/alkalescent/silicon/archive/refs/tags/v1.4.3.tar.gz"
-  sha256 "a4fa24819567960865de07c57b7268812d75048c34a72cbab025b56e357187c5"
+  url "https://github.com/alkalescent/silicon/archive/refs/tags/v1.4.4.tar.gz"
+  sha256 "e5c9726efbc56779ede65f7d22603b8260e71219b1c241bb8b595d7872438dcb"
   head "https://github.com/alkalescent/silicon.git", branch: "master"
   license "MIT"
 
