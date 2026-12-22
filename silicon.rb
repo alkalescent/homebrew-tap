@@ -8,8 +8,8 @@
 class Silicon < Formula
   desc "A Python CLI hello world template"
   homepage "https://github.com/alkalescent/silicon"
-  url "https://github.com/alkalescent/silicon/archive/refs/tags/v1.4.4.tar.gz"
-  sha256 "e5c9726efbc56779ede65f7d22603b8260e71219b1c241bb8b595d7872438dcb"
+  url "https://github.com/alkalescent/silicon/archive/refs/tags/v1.4.5.tar.gz"
+  sha256 "73a81bcc19893c4e8142f814dd8c40d345bbee0872010cf48a16248515828a60"
   head "https://github.com/alkalescent/silicon.git", branch: "master"
   license "MIT"
 
